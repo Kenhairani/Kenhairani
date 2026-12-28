@@ -1,16 +1,17 @@
-## Hi there 👋
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Kenhairani%20Baeha&fontSize=40)
 
-<!--
-**Kenhairani/Kenhairani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=500&lines=Hi+there+👋;Full-Stack+%26+Android+Developer;Database+Teaching+Assistant)
 
-Here are some ideas to get you started:
+## 🔎 About Me
+```sql
+SELECT * FROM developers WHERE name = 'Kenhairani Baeha';
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-- campus   : Universitas Riau (Informatics Engineering)
+-- learning : AI Full-Stack Development
+-- building : web & Android apps
+```
+
+## 🛠️ Tech Stack
+![Skills](https://skillicons.dev/icons?i=js,vue,react,nodejs,express,laravel,java,androidstudio,prisma,sqlite)
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer)
