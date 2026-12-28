@@ -40,4 +40,10 @@ SELECT * FROM developers WHERE name = 'Kenhairani Baeha';
 
 <br>
 
+## Commit Snake
+
+![snake](https://raw.githubusercontent.com/Kenhairani/Kenhairani/output/snake.svg)
+
+<br>
+
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=0:FF8FC7,50:FFB3D9,100:C9A7FF&height=100&section=footer)
