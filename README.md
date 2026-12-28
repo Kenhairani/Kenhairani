@@ -8,7 +8,7 @@
 
 ## About Me
 
-Hi, I'm Kenhairani. I enjoy turning ideas into apps, and I have a soft spot for databases.
+Hi, I'm Ken. I enjoy turning ideas into apps, and I have a soft spot for databases.
 
 ```sql
 SELECT * FROM developers WHERE name = 'Kenhairani Baeha';
