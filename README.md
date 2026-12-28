@@ -1,8 +1,15 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Kenhairani%20Baeha&fontSize=40)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:FF8FC7,50:FFB3D9,100:C9A7FF&height=180&section=header&text=Kenhairani%20Baeha&fontSize=40&fontColor=ffffff)
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=500&lines=Hi+there+👋;Full-Stack+%26+Android+Developer;Database+Teaching+Assistant)
+![Typing](https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&color=FF6FB5&pause=1000&width=500&lines=Hi+there;Full-Stack+%26+Android+Developer;Always+learning+something+new)
 
-## 🔎 About Me
+![views](https://komarev.com/ghpvc/?username=Kenhairani&label=rows+fetched&color=ff8fc7&style=flat-square)
+
+<br>
+
+## About Me
+
+Hi, I'm Kenhairani. I enjoy turning ideas into apps, and I have a soft spot for databases.
+
 ```sql
 SELECT * FROM developers WHERE name = 'Kenhairani Baeha';
 
@@ -11,7 +18,26 @@ SELECT * FROM developers WHERE name = 'Kenhairani Baeha';
 -- building : web & Android apps
 ```
 
-## 🛠️ Tech Stack
-![Skills](https://skillicons.dev/icons?i=js,vue,react,nodejs,express,laravel,java,androidstudio,prisma,sqlite)
+<br>
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer)
+## Tech Stack
+
+**Languages**
+
+![Languages](https://skillicons.dev/icons?i=js,java,php,py&theme=light)
+
+**Frameworks & Libraries**
+
+![Frameworks](https://skillicons.dev/icons?i=vue,react,nodejs,express,laravel,flask&theme=light)
+
+**Database**
+
+![Database](https://skillicons.dev/icons?i=sqlite,prisma&theme=light)
+
+**Tools**
+
+![Tools](https://skillicons.dev/icons?i=vite,git,github,androidstudio&theme=light)
+
+<br>
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:FF8FC7,50:FFB3D9,100:C9A7FF&height=100&section=footer)
